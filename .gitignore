@@ -3,4 +3,5 @@ Thumbs.db
 *.log
 .vscode/
 .idea/
-REPORT.pdf
+Report.pdf
+Report.docx
